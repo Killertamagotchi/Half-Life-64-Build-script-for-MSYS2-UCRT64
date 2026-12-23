@@ -55,9 +55,9 @@ An automated build script for **MSYS2 / UCRT64** on Windows that sets up all dep
 
 This build script automates the compilation of open-source projects created by the N64 homebrew community:
 
-* **[Half-Life Nintendo 64 Port](https://github.com)** by **ToxyCola** – The core Half-Life N64 engine port and asset conversion pipeline.
-* **[LibDragon SDK](https://github.com)** (`preview` branch) – Open-source Nintendo 64 SDK and asset tools.
-* **[Tiny3D](https://github.com)** by **HailToDodongo** – Hardware-accelerated 3D rendering library and `gltf_importer` for LibDragon.
+* **[Half-Life Nintendo 64 Port]([https://github.com](https://github.com/ToxyCola/Half-Life-Nintendo-64-Port)** by **ToxyCola** – The core Half-Life N64 engine port and asset conversion pipeline.
+* **[LibDragon SDK](https://github.com/DragonMinded/libdragon)** (`preview` branch) – Open-source Nintendo 64 SDK and asset tools.
+* **[Tiny3D](https://github.com/HailToDodongo/tiny3d)** by **HailToDodongo** – Hardware-accelerated 3D rendering library and `gltf_importer` for LibDragon.
 * **[MSYS2](https://msys2.org)** – Software distribution and UCRT64 build environment for Windows.
 * **Valve Corporation / Gearbox Software** – Original *Half-Life*, *Opposing Force*, and *Blue Shift* game assets.
 
@@ -111,8 +111,8 @@ Ein automatisiertes Build-Skript für **MSYS2 / UCRT64** unter Windows, das alle
 
 Dieses Build-Skript automatisiert die Erstellung auf Basis von Open-Source-Projekten aus der N64-Homebrew-Community:
 
-* **[Half-Life Nintendo 64 Port](https://github.com)** von **ToxyCola** – Die grundlegende Portierung der *Half-Life*-Engine für das Nintendo 64 sowie die Pipeline zur Konvertierung von Spielinhalten (Assets).
-* **[LibDragon SDK](https://github.com)** (Branch `preview`) – Open-Source-SDK für das Nintendo 64 inklusive Werkzeugen zur Verarbeitung von Spielinhalten.
-* **[Tiny3D](https://github.com)** von **HailToDodongo** – Hardwarebeschleunigte 3D-Rendering-Bibliothek sowie ein `gltf_importer` für LibDragon.
+* **[Half-Life Nintendo 64 Port]([https://github.com](https://github.com/ToxyCola/Half-Life-Nintendo-64-Port)** von **ToxyCola** – Die grundlegende Portierung der *Half-Life*-Engine für das Nintendo 64 sowie die Pipeline zur Konvertierung von Spielinhalten (Assets).
+* **[LibDragon SDK](https://github.com/DragonMinded/libdragon)** (Branch `preview`) – Open-Source-SDK für das Nintendo 64 inklusive Werkzeugen zur Verarbeitung von Spielinhalten.
+* **[Tiny3D](https://github.com/HailToDodongo/tiny3d)** von **HailToDodongo** – Hardwarebeschleunigte 3D-Rendering-Bibliothek sowie ein `gltf_importer` für LibDragon.
 * **[MSYS2](https://msys2.org)** – Software-Distributionsplattform und UCRT64-Build-Umgebung für Windows.
 * **Valve Corporation / Gearbox Software** – Die ursprünglichen Spielinhalte (Assets) von *Half-Life*, *Opposing Force* und *Blue Shift*.
