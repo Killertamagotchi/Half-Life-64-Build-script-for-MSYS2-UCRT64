@@ -111,4 +111,8 @@ Ein automatisiertes Build-Skript für **MSYS2 / UCRT64** unter Windows, das alle
 
 Dieses Build-Skript automatisiert die Erstellung auf Basis von Open-Source-Projekten aus der N64-Homebrew-Community:
 
-* **[Half-Life Nintendo 64 Port](https://github.com)** von **ToxyCola** – Die zugrunde liegende N64-Engine-Portierung und Asset-Pipeline.
+* **[Half-Life Nintendo 64 Port](https://github.com)** von **ToxyCola** – Die grundlegende Portierung der *Half-Life*-Engine für das Nintendo 64 sowie die Pipeline zur Konvertierung von Spielinhalten (Assets).
+* **[LibDragon SDK](https://github.com)** (Branch `preview`) – Open-Source-SDK für das Nintendo 64 inklusive Werkzeugen zur Verarbeitung von Spielinhalten.
+* **[Tiny3D](https://github.com)** von **HailToDodongo** – Hardwarebeschleunigte 3D-Rendering-Bibliothek sowie ein `gltf_importer` für LibDragon.
+* **[MSYS2](https://msys2.org)** – Software-Distributionsplattform und UCRT64-Build-Umgebung für Windows.
+* **Valve Corporation / Gearbox Software** – Die ursprünglichen Spielinhalte (Assets) von *Half-Life*, *Opposing Force* und *Blue Shift*.
